@@ -31,7 +31,7 @@ function registerUser() {
         button.style.background = "#28a745";
 
         setTimeout(() => {
-            window.location.href = "login.html";
+            window.location.href = "index.html";
         }, 800);
 
     }, 1000);
@@ -98,7 +98,7 @@ function logoutUser() {
 
     localStorage.removeItem("loggedUser");
 
-    window.location.href = "login.html"
+    window.location.href = "index.html"
 } 
 
 function toggleMenu() {
