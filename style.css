@@ -89,7 +89,7 @@ body{
         position:fixed;
         top:0;
         left:-100%;
-        width:35%;
+        width:45%;
         height:100vh;
         background:#ffffff;
         display:flex;
@@ -393,3 +393,5 @@ button:hover{
     }
 
 }
+
+

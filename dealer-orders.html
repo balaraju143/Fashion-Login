@@ -64,6 +64,36 @@ table td{
     border-radius:8px;
     cursor:pointer;
 }
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    margin:25px 0;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    margin-bottom:0;
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+@media(max-width:768px){
+
+    .cards{
+        display:grid;
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .card{
+        margin:0;
+        padding:25px;
+    }
+
+}
+
 
 </style>
 
