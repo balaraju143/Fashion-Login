@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 - Page Not Found</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#233f7a,#35538c);
+}
+
+.error-container{
+    text-align:center;
+    background:#fff;
+    padding:50px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.error-container h1{
+    font-size:120px;
+    color:#233f7a;
+}
+
+.error-container h2{
+    margin-bottom:15px;
+    color:#222;
+}
+
+.error-container p{
+    color:#666;
+    margin-bottom:25px;
+}
+
+.home-btn{
+    display:inline-block;
+    background:#233f7a;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.home-btn:hover{
+    background:#35538c;
+}
+
+@media(max-width:768px){
+
+    .error-container{
+        width:90%;
+        padding:30px;
+    }
+
+    .error-container h1{
+        font-size:80px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="error-container">
+
+    <h1>404</h1>
+
+    <h2>Oops! Page Not Found</h2>
+
+    <p>The page you are looking for doesn't exist.</p>
+
+    <a href="Login.html" class="home-btn">
+        Back To Login
+    </a>
+
+</div>
+
+</body>
+</html>
