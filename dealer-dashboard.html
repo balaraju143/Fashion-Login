@@ -127,27 +127,28 @@
 
 @media(max-width:768px){
 
+   
+   .mobile-header{
+    display:flex;
+    justify-content:flex-start;
+    align-items:center;
+    padding:10px 0 15px;
+    background:transparent;
+}
+.menu-btn{
+    background:#fff;
+    color:#233f7a;
+    border:none;
+    width:60px;
+    height:55px;
+    border-radius:10px;
+    font-size:28px;
+    cursor:pointer;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+     
 
-      .mobile-header{
-        display:flex;
-        justify-content:flex-start;
-        align-items:center;
-        padding:0;
-        margin-bottom:15px;
-        background:transparent;
-    }
-
-    .menu-btn{
-        width:50px;
-        height:50px;
-        background:#08163d;
-        color:white;
-        border:none;
-        border-radius:8px;
-        font-size:24px;
-        cursor:pointer;
-        margin:0;
-    }
+  
 
     .sidebar{
         position:fixed;
@@ -186,7 +187,9 @@
 <h2>Dealer Panel</h2>
 
 <ul>
-<li>Dashboard</li>
+<li onclick="window.location.href='dealer-dashboard.html'">
+    Dashboard
+</li>
 <li onclick="window.location.href='dealer-orders.html'">
     Orders
 </li>

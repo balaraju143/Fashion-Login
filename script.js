@@ -5,13 +5,56 @@ function registerUser() {
     const name = document.getElementById("name").value.trim();
     const email = document.getElementById("signupEmail").value.trim();
     const password = document.getElementById("signupPassword").value.trim();
+    const confirmPassword = document.getElementById("confirmPassword").value.trim();
     const role = document.getElementById("signupRole").value;
 
     const button = document.querySelector(".register-btn");
 
-    if(name === "" || email === "" || password === ""){
+    if(name === "" || email === "" || password === "" || confirmPassword === ""){
 
         button.innerHTML = "Please Fill All Fields";
+        button.style.background = "#dc3545";
+
+        setTimeout(() => {
+            button.innerHTML = "Create Account";
+            button.style.background = "#233f7a";
+        }, 2000);
+
+        return;
+    }
+
+    // Only letters allowed in name
+    if(!/^[A-Za-z ]+$/.test(name)){
+
+        button.innerHTML = "Only Letters Allowed";
+        button.style.background = "#dc3545";
+
+        setTimeout(() => {
+            button.innerHTML = "Create Account";
+            button.style.background = "#233f7a";
+        }, 2000);
+
+        return;
+    }
+
+    // Password minimum 8 characters
+    if(password.length < 8){
+
+        button.innerHTML = "Password Min 8 Characters";
+        button.style.background = "#dc3545";
+
+        setTimeout(() => {
+            button.innerHTML = "Create Account";
+            button.style.background = "#233f7a";
+        }, 2000);
+
+        return;
+    }
+
+    // Confirm password validation
+    if(password !== confirmPassword){
+
+        button.innerHTML = "Passwords Not Match";
         button.style.background = "#dc3545";
 
         setTimeout(() => {
@@ -36,7 +79,6 @@ function registerUser() {
 
     }, 1000);
 }
-
 // Login User
 
 function loginUser() {
@@ -59,6 +101,21 @@ function loginUser() {
 
         return;
     }
+    
+if(password.length < 8){
+
+    button.innerHTML = "Password Min 8 Characters";
+    button.style.background = "#dc3545";
+
+    setTimeout(() => {
+        button.innerHTML = "Login To Dashboard";
+        button.style.background = "#233f7a";
+    }, 2000);
+
+    return;
+}
+
+
 
     // Save email for dashboard welcome message
     localStorage.setItem("loggedUser", email);
@@ -114,3 +171,5 @@ function toggleMenu() {
 function toggleNavMenu() {
     document.getElementById("navLinks").classList.toggle("active");
 }
+
+

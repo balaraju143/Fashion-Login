@@ -15,6 +15,8 @@ body{
 }
 
 
+
+
 /* Navbar */
 
 .navbar{
@@ -28,6 +30,7 @@ body{
 .navbar{
     position:relative;
     z-index:1000;
+    background:#fff;
 }
 
 
@@ -68,11 +71,10 @@ body{
 @media(max-width:768px){
 
     .navbar{
-        flex-direction:row;
+        display:flex;
         justify-content:space-between;
         align-items:center;
         padding:15px 20px;
-
     }
 
     .logo img{
@@ -82,24 +84,27 @@ body{
 
     .menu-toggle{
         display:block;
+        font-size:30px;
+        cursor:pointer;
+        color:#233f7a;
     }
-@media(max-width:768px){
 
     .nav-links{
         position:fixed;
-        top:0;
+        top:70px;
         left:-100%;
-        width:45%;
+        width:55%;
         height:100vh;
-        background:#ffffff;
+        background:#fff;
         display:flex;
         flex-direction:column;
-        justify-content:center;
         align-items:center;
-        gap:40px;
-        transition:0.3s ease;
-        z-index:2000;
+        gap:30px;
+        padding-top:40px;
         list-style:none;
+        transition:0.3s ease;
+        z-index:999;
+        margin:0;
     }
 
     .nav-links.active{
@@ -107,18 +112,19 @@ body{
     }
 
     .nav-links li{
+        list-style:none;
         margin:0;
     }
 
     .nav-links a{
         text-decoration:none;
         color:#222;
-        font-size:24px;
+        font-size:22px;
         font-weight:600;
     }
+}
 
-}
-}
+
 .nav-links{
     display:flex;
     gap:25px;
@@ -129,6 +135,13 @@ body{
     text-decoration:none;
     color:#222;
     font-weight:600;
+}
+
+
+
+ul.nav-links,
+ul.nav-links li{
+    list-style:none !important;
 }
 
 /* Login & Signup */
@@ -395,3 +408,102 @@ button:hover{
 }
 
 
+.password-box{
+    position:relative;
+    margin-bottom:15px;
+}
+
+.password-box input{
+    width:100%;
+    padding:14px;
+    padding-right:45px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+.toggle-icon{
+    position:absolute;
+    right:15px;
+    top:50%;
+    transform:translateY(-50%);
+    cursor:pointer;
+    color:#666;
+}
+
+
+
+/* Signup Layout */
+.signup-container{
+    display:flex;
+    justify-content:center;
+    align-items:stretch;
+    gap:30px;
+    width:100%;
+    max-width:1000px;
+}
+
+/* Left Fashion Card */
+.fashion-info-card{
+    width:100%;
+    max-width:440px;
+    background:lightblue;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+    color:#233f7a;
+}
+
+.fashion-info-card h1{
+    font-size:28px;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.fashion-info-card p{
+    color:#555;
+    line-height:1.6;
+    margin-bottom:15px;
+}
+
+.info-item{
+    background:#f8f9fc;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:12px;
+}
+
+.info-item h3{
+    color:#233f7a;
+    margin-bottom:5px;
+    font-size:16px;
+}
+
+.info-item p{
+    font-size:14px;
+    margin:0;
+}
+
+/* Right Register Card */
+.auth-card{
+    width:100%;
+    max-width:440px;
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+    .signup-container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .fashion-info-card,
+    .auth-card{
+        width:100%;
+        max-width:440px;
+    }
+    
+    .left-panel{
+        display:none;
+    }
+}

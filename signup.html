@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fashion Register</title>
-
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -29,27 +29,82 @@
 
 <div class="auth-container">
 
+
+
+      <div class="signup-container">
+
+        <!-- Left Side Fashion Content -->
+        <div class="fashion-info-card">
+
+            <h1>Discover Your Perfect Style</h1>
+
+            <p>
+                Explore the latest fashion trends, premium collections,
+                and exclusive styles designed to make every outfit stand out.
+            </p>
+
+            <div class="info-item">
+                <h3>👗 Trendy Fashion</h3>
+                <p>Latest collections and seasonal styles.</p>
+            </div>
+
+            <div class="info-item">
+                <h3>🛍 Premium Brands</h3>
+                <p>Shop top brands with elegance and quality.</p>
+            </div>
+
+            <div class="info-item">
+                <h3>🚚 Fast Delivery</h3>
+                <p>Quick and secure delivery to your doorstep.</p>
+            </div>
+
+            <div class="info-item">
+                <h3>💎 Exclusive Offers</h3>
+                <p>Special discounts and member rewards.</p>
+            </div>
+
+        </div>
+
+
+
+
     <div class="auth-card">
 
         <h2>Create Account</h2>
 
-        <input
-            type="text"
-            id="name"
-            placeholder="Full Name"
-        >
+       <input
+    type="text"
+    id="name"
+    placeholder="Enter Full Name"
+    oninput="this.value=this.value.replace(/[^a-zA-Z ]/g,'')"
+>
 
         <input
             type="email"
             id="signupEmail"
             placeholder="Email Address"
         >
+<div class="password-box">
+    <input
+        type="password"
+        id="signupPassword"
+        placeholder="Enter Password"
+    >
+    <i class="fa-solid fa-eye toggle-icon"
+       onclick="togglePassword('signupPassword', this)">
+    </i>
+</div>
 
-        <input
-            type="password"
-            id="signupPassword"
-            placeholder="Password"
-        >
+<div class="password-box">
+    <input
+        type="password"
+        id="confirmPassword"
+        placeholder="Confirm Password"
+    >
+    <i class="fa-solid fa-eye toggle-icon"
+       onclick="togglePassword('confirmPassword', this)">
+    </i>
+</div>
 
         <select id="signupRole">
             <option value="buyer">Buyer</option>
